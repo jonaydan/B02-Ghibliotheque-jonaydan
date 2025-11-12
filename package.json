@@ -1,0 +1,24 @@
+{
+  "name": "b02-ghibliotheque-jonaydan",
+  "version": "1.0.0",
+  "description": "Le studio Ghibli a produit des films d'animation extraordinaires, mais nous n'avons pas encore de site pour les mettre en valeur !",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/O-clock-Falun/B02-Ghibliotheque-jonaydan.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/O-clock-Falun/B02-Ghibliotheque-jonaydan/issues"
+  },
+  "homepage": "https://github.com/O-clock-Falun/B02-Ghibliotheque-jonaydan#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
