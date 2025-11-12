@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/O-clock-Falun/B02-Ghibliotheque-jonaydan#readme",
   "dependencies": {
+    "ejs": "^3.1.10",
     "express": "^5.1.0"
   },
   "devDependencies": {
