@@ -1,52 +1,36 @@
 <!DOCTYPE html>
 <html lang="fr" data-theme="light">
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>
-    Ghibliothèque | Page non trouvée
-  </title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
-  <link rel="stylesheet" href="/css/style.css">
-</head>
+<%- include('partials/head', { title: movie.title }) %>
+
 
 <body>
-  <header class="container">
-    <nav>
-      <ul>
-        <li>
-          <strong>
-            <a href="/" class="contrast">
-              <img src="/img/ponyo.png" alt="Logo Ghibliothèque" class="logo">
-              Ghibliothèque
-            </a>
-          </strong>
-        </li>
-      </ul>
-      <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/movies">Films</a></li>
-      </ul>
-    </nav>
-  </header>
+<%- include('partials/header') %>
 
   <main class="container">
     <article class="text-center">
       <hgroup>
-        <h1>404</h1>
-        <h2>Page non trouvée</h2>
+        <h1><%= movie.title %></h1>
+        <h2><%= movie.original_title %> (<%= movie.release_date %>)</h2>
       </hgroup>
+      <p><strong>Durée:</strong>
+            <%= movie.duration %> minutes
+          </p>
+      <div>
+        <img src="<%= movie.image_src %>" alt="<%= movie.title %>"
+          style="width: 100%; height: auto; border-radius: 5px;">
+      </div>
+      <h3>Synopsis</h3>
+      <p><%= movie.description %></p>
 
-      <a href="/" role="button">Retour à l'accueil</a>
+
+      <a href="/" role="button" class="secondary">Retour à la liste des films</a>
+
+
     </article>
   </main>
 
-  <footer class="container">
-    <small>
-      &copy; 2025 Ghibliothèque - Un site dédié aux films du Studio Ghibli
-    </small>
-  </footer>
+  <%- include('partials/footer') %>
 </body>
 
 </html>
